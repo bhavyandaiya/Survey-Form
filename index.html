@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <div id="main-main">
+        <div id="heading">
+            <h1 id="title">Fill out this survey form</h1>
+            <br>
+            <p id="description">This is a project from freecodecamp.org and here I have to make a survey form demo and this is all done by HTML and CSS</p>
+            </div>
+        <form action="" id="survey-form">
+            <label id="name-label">
+                <h4>Name: </h4>
+                <input type="text" id="name" placeholder="Enter your name" required>
+            </label>
+            <label id="email-label">
+                <h4>Email: </h4>
+                <input type="email" id="email" placeholder="Enter your email id" required>
+            </label>
+            <label id="number-label" >
+                <h4>Age: (Optional)</h4>
+                <input type="number" id="number" placeholder="Enter your age" min="18" max="99">
+            </label>
+            <h4>What is your highest education degree?</h4>
+            <select name="dropdown" id="dropdown">
+                <option value="" disabled selected>Choose an option from the dropdown menu</option>
+                <option value="10th">10th</option>
+                <option value="12th">12th</option>
+                <option value="Bachelors">Bachelors</option>
+                <option value="Graduate">Graduate</option>
+                <option value="PHD">PHD</option>
+            </select>
+            <h4>Are you currentyl employed?</h4>
+            <label>
+                <input type="radio" name="employment" value="yes">
+                Yes
+            </label>
+            <label>
+                <input type="radio" name="employment" value="no">
+                No
+            </label>
+            <h4>Select all that apply</h4>
+            <input type="checkbox" multiple value="iPhone">I have an iPhone
+            <input type="checkbox" multiple value="Android">I have an Android
+            <input type="checkbox" multiple value="Car">I have a Car
+            <input type="checkbox" multiple value="Bike">I have a Bike
+            <label for="message">
+                <h4>Any additional information which you'd like to share?</h4>
+                <textarea name="Suggestions" id="Suggestions" rows="4" column="50" placeholder="Enter text here."></textarea>
+            </label>
+            <br>
+            <br>
+            <button id="submit">submit</button>
+        </form>
+    </div>
+</body>
+</html>
